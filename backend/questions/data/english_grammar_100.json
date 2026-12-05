@@ -1,0 +1,1202 @@
+[
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "By the time the train arrived, we ______ for over two hours.",
+    "options": [
+      "waited",
+      "have waited",
+      "had been waiting",
+      "were waiting"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "She ______ in Kolkata since she graduated from university.",
+    "options": [
+      "lives",
+      "has lived",
+      "lived",
+      "is living"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "If I ______ you, I would accept the job offer immediately.",
+    "options": [
+      "am",
+      "was",
+      "were",
+      "had been"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "Look at those dark clouds! It ______ soon.",
+    "options": [
+      "rains",
+      "will have rained",
+      "is going to rain",
+      "rained"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "The sun ______ in the east and sets in the west.",
+    "options": [
+      "rise",
+      "rises",
+      "rose",
+      "is rising"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "When I called him last night, he ______ dinner.",
+    "options": [
+      "had",
+      "was having",
+      "has had",
+      "is having"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "By next December, they ______ their new house.",
+    "options": [
+      "will build",
+      "will have built",
+      "are building",
+      "built"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "Neither of the boys ______ willing to admit the mistake.",
+    "options": [
+      "were",
+      "are",
+      "was",
+      "have been"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "I wish I ______ harder for the exam last week.",
+    "options": [
+      "studied",
+      "have studied",
+      "had studied",
+      "would study"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "Scarcely ______ the station when the train left.",
+    "options": [
+      "had he reached",
+      "he had reached",
+      "did he reached",
+      "he reached"
+    ],
+    "correct_index": 0,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "Water ______ at 100 degrees Celsius.",
+    "options": [
+      "boil",
+      "boils",
+      "is boiling",
+      "boiled"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "She ______ her keys; she cannot find them anywhere.",
+    "options": [
+      "lost",
+      "has lost",
+      "had lost",
+      "loses"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "Before she moved to Mumbai, she ______ in Delhi for five years.",
+    "options": [
+      "lives",
+      "has lived",
+      "had lived",
+      "was living"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "We ______ to the cinema tonight. Do you want to join?",
+    "options": [
+      "go",
+      "are going",
+      "went",
+      "have gone"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "If he had studied well, he ______ the test.",
+    "options": [
+      "would pass",
+      "will pass",
+      "would have passed",
+      "passed"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "It is high time we ______ home.",
+    "options": [
+      "go",
+      "went",
+      "have gone",
+      "will go"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "The patient ______ before the doctor arrived.",
+    "options": [
+      "died",
+      "has died",
+      "had died",
+      "was dying"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "Don't disturb him; he ______ his homework right now.",
+    "options": [
+      "does",
+      "did",
+      "is doing",
+      "has done"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "I ______ him since we met at the conference.",
+    "options": [
+      "didn't see",
+      "haven't seen",
+      "hadn't seen",
+      "don't see"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Tenses & Verb Forms",
+    "prompt": "While she was reading a book, her brother ______ video games.",
+    "options": [
+      "played",
+      "was playing",
+      "plays",
+      "has played"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Subject-Verb Agreement",
+    "prompt": "The quality of these mangoes ______ not good.",
+    "options": [
+      "are",
+      "were",
+      "is",
+      "have been"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Subject-Verb Agreement",
+    "prompt": "Bread and butter ______ his daily breakfast.",
+    "options": [
+      "are",
+      "is",
+      "were",
+      "have"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Subject-Verb Agreement",
+    "prompt": "Either the manager or the employees ______ responsible for the error.",
+    "options": [
+      "is",
+      "was",
+      "are",
+      "has been"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Subject-Verb Agreement",
+    "prompt": "A pair of shoes ______ lying in the corner of the room.",
+    "options": [
+      "are",
+      "were",
+      "is",
+      "have been"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Subject-Verb Agreement",
+    "prompt": "Mathematics ______ my favorite subject in school.",
+    "options": [
+      "are",
+      "were",
+      "is",
+      "have been"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Subject-Verb Agreement",
+    "prompt": "The committee ______ divided in their opinions.",
+    "options": [
+      "is",
+      "was",
+      "were",
+      "has"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Subject-Verb Agreement",
+    "prompt": "Ten kilometers ______ a long distance to walk.",
+    "options": [
+      "are",
+      "is",
+      "were",
+      "have been"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Subject-Verb Agreement",
+    "prompt": "Each of the students ______ given a certificate.",
+    "options": [
+      "were",
+      "are",
+      "was",
+      "have been"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Subject-Verb Agreement",
+    "prompt": "The captain, along with his teammates, ______ arrived.",
+    "options": [
+      "have",
+      "has",
+      "are",
+      "were"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Subject-Verb Agreement",
+    "prompt": "Many a man ______ tried to climb this mountain.",
+    "options": [
+      "have",
+      "has",
+      "are",
+      "were"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Subject-Verb Agreement",
+    "prompt": "The news ______ too good to be true.",
+    "options": [
+      "are",
+      "were",
+      "is",
+      "have been"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Subject-Verb Agreement",
+    "prompt": "A number of people ______ waiting outside the gate.",
+    "options": [
+      "is",
+      "was",
+      "are",
+      "has been"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Subject-Verb Agreement",
+    "prompt": "The number of accidents on this road ______ increased recently.",
+    "options": [
+      "have",
+      "has",
+      "are",
+      "were"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Subject-Verb Agreement",
+    "prompt": "Slow and steady ______ the race.",
+    "options": [
+      "win",
+      "wins",
+      "winning",
+      "have won"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Subject-Verb Agreement",
+    "prompt": "None of the information ______ accurate.",
+    "options": [
+      "are",
+      "were",
+      "is",
+      "have been"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "He is afraid ______ spiders.",
+    "options": [
+      "from",
+      "with",
+      "of",
+      "at"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "She has been suffering ______ fever since Monday.",
+    "options": [
+      "with",
+      "from",
+      "of",
+      "by"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "The cat jumped ______ the table.",
+    "options": [
+      "in",
+      "upon",
+      "at",
+      "between"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "Distribute these sweets ______ the two brothers.",
+    "options": [
+      "among",
+      "between",
+      "with",
+      "in"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "He prefers tea ______ coffee.",
+    "options": [
+      "than",
+      "over",
+      "to",
+      "from"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "She is good ______ painting.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "with"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "Although he is rich, ______ he is unhappy.",
+    "options": [
+      "but",
+      "yet",
+      "so",
+      "because"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "Wait here ______ I come back.",
+    "options": [
+      "unless",
+      "until",
+      "while",
+      "since"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "Hardly had I stepped out ______ it started raining.",
+    "options": [
+      "than",
+      "then",
+      "when",
+      "while"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "He died ______ cholera.",
+    "options": [
+      "from",
+      "of",
+      "with",
+      "by"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "We must abide ______ the rules of the institution.",
+    "options": [
+      "with",
+      "to",
+      "by",
+      "on"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "No sooner did the bell ring ______ the students ran out.",
+    "options": [
+      "when",
+      "then",
+      "than",
+      "after"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "She congratulated me ______ my success.",
+    "options": [
+      "for",
+      "on",
+      "at",
+      "with"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "Walk carefully lest you ______ fall.",
+    "options": [
+      "would",
+      "could",
+      "should",
+      "might"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "The book is lying ______ the table.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "into"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "He is senior ______ me by two years.",
+    "options": [
+      "than",
+      "from",
+      "to",
+      "of"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "I have not seen him ______ last year.",
+    "options": [
+      "for",
+      "from",
+      "since",
+      "by"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "You will not pass ______ you work hard.",
+    "options": [
+      "if",
+      "unless",
+      "until",
+      "though"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "Divide this cake ______ all the children.",
+    "options": [
+      "between",
+      "among",
+      "to",
+      "for"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Prepositions & Conjunctions",
+    "prompt": "He was accused ______ theft.",
+    "options": [
+      "for",
+      "with",
+      "of",
+      "by"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Articles & Determiners",
+    "prompt": "He is ______ honest man.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Articles & Determiners",
+    "prompt": "______ Ganga is a sacred river in India.",
+    "options": [
+      "A",
+      "An",
+      "The",
+      "No article"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Articles & Determiners",
+    "prompt": "She wants to become ______ engineer.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Articles & Determiners",
+    "prompt": "I saw ______ one-eyed man on the street.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correct_index": 0,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Articles & Determiners",
+    "prompt": "______ knowledge is a dangerous thing.",
+    "options": [
+      "A little",
+      "Little",
+      "The little",
+      "Few"
+    ],
+    "correct_index": 0,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Articles & Determiners",
+    "prompt": "He is ______ university student.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correct_index": 0,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Articles & Determiners",
+    "prompt": "______ gold is a precious metal.",
+    "options": [
+      "A",
+      "An",
+      "The",
+      "No article"
+    ],
+    "correct_index": 3,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Articles & Determiners",
+    "prompt": "Can you pass me ______ salt, please?",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Articles & Determiners",
+    "prompt": "There are ______ apples in the basket; we can make a pie.",
+    "options": [
+      "few",
+      "a few",
+      "little",
+      "a little"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Articles & Determiners",
+    "prompt": "He plays ______ piano very well.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Articles & Determiners",
+    "prompt": "______ Himalayas lie to the north of India.",
+    "options": [
+      "A",
+      "An",
+      "The",
+      "No article"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Articles & Determiners",
+    "prompt": "She arrived ______ hour late.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Articles & Determiners",
+    "prompt": "______ Pacific Ocean is the largest ocean in the world.",
+    "options": [
+      "A",
+      "An",
+      "The",
+      "No article"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Articles & Determiners",
+    "prompt": "There is ______ hope of his recovery; his condition is critical.",
+    "options": [
+      "a little",
+      "little",
+      "few",
+      "a few"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Articles & Determiners",
+    "prompt": "Kalidasa is often called ______ Shakespeare of India.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Active/Passive Voice & Direct/Indirect Speech",
+    "prompt": "Passive voice of: \"She writes a letter.\"",
+    "options": [
+      "A letter is written by her.",
+      "A letter was written by her.",
+      "A letter is being written by her.",
+      "A letter has been written by her."
+    ],
+    "correct_index": 0,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Active/Passive Voice & Direct/Indirect Speech",
+    "prompt": "Passive voice of: \"Who broke the window?\"",
+    "options": [
+      "By whom was the window broken?",
+      "By whom the window was broken?",
+      "Who was the window broken by?",
+      "Both A and C"
+    ],
+    "correct_index": 3,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Active/Passive Voice & Direct/Indirect Speech",
+    "prompt": "Passive voice of: \"Open the door.\"",
+    "options": [
+      "The door should be opened.",
+      "Let the door be opened.",
+      "Let the door open.",
+      "The door is opened."
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Active/Passive Voice & Direct/Indirect Speech",
+    "prompt": "Passive voice of: \"They are building a bridge.\"",
+    "options": [
+      "A bridge is built by them.",
+      "A bridge was being built by them.",
+      "A bridge is being built by them.",
+      "A bridge has been built by them."
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Active/Passive Voice & Direct/Indirect Speech",
+    "prompt": "Passive voice of: \"Someone has stolen my watch.\"",
+    "options": [
+      "My watch was stolen.",
+      "My watch has been stolen.",
+      "My watch had been stolen.",
+      "My watch is stolen."
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Active/Passive Voice & Direct/Indirect Speech",
+    "prompt": "Active voice of: \"The thief was caught by the police.\"",
+    "options": [
+      "The police catch the thief.",
+      "The police had caught the thief.",
+      "The police caught the thief.",
+      "The police were catching the thief."
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Active/Passive Voice & Direct/Indirect Speech",
+    "prompt": "Indirect speech: He said, \"I am busy now.\"",
+    "options": [
+      "He said that he is busy now.",
+      "He said that he was busy then.",
+      "He said that I was busy then.",
+      "He said that he was busy now."
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Active/Passive Voice & Direct/Indirect Speech",
+    "prompt": "Indirect speech: She said to me, \"Where do you live?\"",
+    "options": [
+      "She asked me where I lived.",
+      "She asked me where did I live.",
+      "She told me where I live.",
+      "She asked me where do I live."
+    ],
+    "correct_index": 0,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Active/Passive Voice & Direct/Indirect Speech",
+    "prompt": "Indirect speech: The teacher said, \"The Earth revolves around the Sun.\"",
+    "options": [
+      "The teacher said that the Earth revolved around the Sun.",
+      "The teacher said that the Earth revolves around the Sun.",
+      "The teacher said that the Earth had revolved around the Sun.",
+      "The teacher asked if the Earth revolves around the Sun."
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Active/Passive Voice & Direct/Indirect Speech",
+    "prompt": "Indirect speech: He said, \"Please help me.\"",
+    "options": [
+      "He ordered me to help him.",
+      "He requested me to help him.",
+      "He said to help him.",
+      "He advised me to help him."
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Active/Passive Voice & Direct/Indirect Speech",
+    "prompt": "Indirect speech: She said, \"I will go to Delhi tomorrow.\"",
+    "options": [
+      "She said that she will go to Delhi tomorrow.",
+      "She said that she would go to Delhi the next day.",
+      "She said that she would go to Delhi tomorrow.",
+      "She said that she goes to Delhi the next day."
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Active/Passive Voice & Direct/Indirect Speech",
+    "prompt": "Passive voice of: \"I know him.\"",
+    "options": [
+      "He is known by me.",
+      "He is known to me.",
+      "He was known to me.",
+      "He is known with me."
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Active/Passive Voice & Direct/Indirect Speech",
+    "prompt": "Indirect speech: Rahul said, \"Alas! I am ruined.\"",
+    "options": [
+      "Rahul said with sorrow that he is ruined.",
+      "Rahul exclaimed with sorrow that he was ruined.",
+      "Rahul exclaimed that he has been ruined.",
+      "Rahul cried that I am ruined."
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Active/Passive Voice & Direct/Indirect Speech",
+    "prompt": "Passive voice of: \"Did you finish the work?\"",
+    "options": [
+      "Was the work finished by you?",
+      "Were the work finished by you?",
+      "Is the work finished by you?",
+      "Had the work been finished by you?"
+    ],
+    "correct_index": 0,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Active/Passive Voice & Direct/Indirect Speech",
+    "prompt": "Indirect speech: Mother said to him, \"Don't play in the sun.\"",
+    "options": [
+      "Mother forbade him to play in the sun.",
+      "Mother ordered him to not play in the sun.",
+      "Mother said him not to play in the sun.",
+      "Mother requested him not play in the sun."
+    ],
+    "correct_index": 0,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Modals, Pronouns, Adjectives & Adverbs",
+    "prompt": "______ I come in, sir?",
+    "options": [
+      "Can",
+      "May",
+      "Might",
+      "Would"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Modals, Pronouns, Adjectives & Adverbs",
+    "prompt": "You ______ respect your elders.",
+    "options": [
+      "can",
+      "may",
+      "ought to",
+      "might"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Modals, Pronouns, Adjectives & Adverbs",
+    "prompt": "She runs ______ than her sister.",
+    "options": [
+      "fast",
+      "faster",
+      "fastest",
+      "more fast"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Modals, Pronouns, Adjectives & Adverbs",
+    "prompt": "This is the ______ movie I have ever seen.",
+    "options": [
+      "bad",
+      "worse",
+      "worst",
+      "most bad"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Modals, Pronouns, Adjectives & Adverbs",
+    "prompt": "The boy ______ won the race is my cousin.",
+    "options": [
+      "whom",
+      "whose",
+      "who",
+      "which"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Modals, Pronouns, Adjectives & Adverbs",
+    "prompt": "Between you and ______, he is not trustworthy.",
+    "options": [
+      "I",
+      "me",
+      "myself",
+      "mine"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Modals, Pronouns, Adjectives & Adverbs",
+    "prompt": "They enjoyed ______ at the party.",
+    "options": [
+      "them",
+      "theirs",
+      "themselves",
+      "itself"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Modals, Pronouns, Adjectives & Adverbs",
+    "prompt": "He speaks English ______.",
+    "options": [
+      "fluent",
+      "fluently",
+      "fluency",
+      "more fluent"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Modals, Pronouns, Adjectives & Adverbs",
+    "prompt": "______ you work hard, you will not succeed.",
+    "options": [
+      "If",
+      "Unless",
+      "Until",
+      "Provided"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Modals, Pronouns, Adjectives & Adverbs",
+    "prompt": "She is ______ intelligent to be fooled.",
+    "options": [
+      "very",
+      "so",
+      "too",
+      "much"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Modals, Pronouns, Adjectives & Adverbs",
+    "prompt": "We ______ wear a helmet while riding a bike; it's the law.",
+    "options": [
+      "could",
+      "might",
+      "must",
+      "would"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Modals, Pronouns, Adjectives & Adverbs",
+    "prompt": "This book is ______; that one is yours.",
+    "options": [
+      "my",
+      "me",
+      "mine",
+      "myself"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Modals, Pronouns, Adjectives & Adverbs",
+    "prompt": "Mount Everest is the ______ peak in the world.",
+    "options": [
+      "high",
+      "higher",
+      "highest",
+      "most high"
+    ],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Modals, Pronouns, Adjectives & Adverbs",
+    "prompt": "He ______ swim across the river when he was young.",
+    "options": [
+      "can",
+      "could",
+      "may",
+      "should"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "topic": "Modals, Pronouns, Adjectives & Adverbs",
+    "prompt": "Everyone should do ______ duty.",
+    "options": [
+      "their",
+      "his/her",
+      "our",
+      "your"
+    ],
+    "correct_index": 1,
+    "difficulty": "medium"
+  }
+]

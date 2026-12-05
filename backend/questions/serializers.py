@@ -5,7 +5,7 @@ class QuestionSerializer(serializers.ModelSerializer):
     author_name = serializers.CharField(source="author.username", read_only=True)
     class Meta:
         model = Question
-        fields = ("id", "prompt", "options", "correct_index", "difficulty", "author", "author_name", "created_at")
+        fields = ("id", "topic", "prompt", "options", "correct_index", "difficulty", "author", "author_name", "created_at")
         read_only_fields = ("id", "author", "author_name", "created_at")
     def validate_options(self, value):
         if not isinstance(value, list) or len(value) < 2 or len(value) > 6:

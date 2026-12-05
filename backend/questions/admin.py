@@ -3,4 +3,4 @@ from .models import Question
 
 @admin.register(Question)
 class QuestionAdmin(admin.ModelAdmin):
-    list_display = ("id", "prompt", "difficulty", "author", "created_at")
+    list_display = ("id", "topic", "prompt", "difficulty", "author", "created_at")

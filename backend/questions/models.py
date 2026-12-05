@@ -7,6 +7,7 @@ class Question(models.Model):
         MEDIUM = "medium", "Medium"
         HARD = "hard", "Hard"
     author = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="questions")
+    topic = models.CharField(max_length=80, default="General")
     prompt = models.TextField(max_length=1000)
     options = models.JSONField()
     correct_index = models.PositiveSmallIntegerField()
