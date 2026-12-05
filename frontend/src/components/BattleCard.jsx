@@ -1,6 +1,6 @@
 export default function BattleCard({ battle, user, onJoin, onOpen, onAccept, pending = false }) {
   const owner = battle.owner === user?.id;
-  const myRequest = battle.requests?.some((item) => item.user === user?.id);
+  const myRequest = battle.my_request;
   return <article className="battle-card">
     <div className="battle-card-top"><span className={`status-pill status-${battle.status}`}>{battle.status}</span><span className="battle-id">DUEL #{String(battle.id).padStart(4, '0')}</span></div>
     <div className="battle-host"><span className="host-avatar">{battle.owner_name?.slice(0, 1).toUpperCase()}</span><div><span className="eyebrow">HOSTED BY</span><strong>{battle.owner_name}</strong></div></div>

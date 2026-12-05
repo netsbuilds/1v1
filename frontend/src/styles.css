@@ -118,6 +118,9 @@ button { color: inherit; }
 .auth-switch a { color: var(--lime); font-weight: 700; margin-left: 4px; }
 .notice { margin: 12px 0; padding: 11px 13px; border-radius: 7px; color: #ffb5ba; background: rgba(255,107,117,.09); border: 1px solid rgba(255,107,117,.2); font-size: 11px; line-height: 1.5; }
 .notice-success { color: var(--lime); background: rgba(209,245,106,.08); border-color: rgba(209,245,106,.18); }
+.join-alert { display: flex; align-items: center; gap: 12px; }
+.join-alert > span { flex: 1; }
+.notice-dismiss { border: 0; background: none; color: var(--lime); cursor: pointer; font-size: 18px; padding: 0 4px; }
 .management-layout { display: grid; grid-template-columns: minmax(290px, .8fr) minmax(0, 1.2fr); gap: 18px; align-items: start; }
 .panel { padding: 23px; }
 .question-form { position: sticky; top: 96px; }
