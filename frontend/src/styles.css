@@ -1,23 +1,24 @@
 :root {
   font-family: 'DM Sans', sans-serif;
-  color: #e9ebf3;
-  background: #0c101b;
+  color: #f8eaff;
+  background: #1a0b31;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
-  --bg: #0c101b;
-  --panel: #131a29;
-  --panel-raised: #182133;
-  --line: rgba(199, 211, 235, .11);
-  --muted: #8e9ab1;
-  --soft: #b8c1d2;
-  --white: #f4f5f9;
-  --lime: #d1f56a;
-  --lime-deep: #9ac829;
-  --red: #ff6b75;
-  --yellow: #f8c968;
+  --bg: #1a0b31;
+  --panel: #32134f;
+  --panel-raised: #442064;
+  --line: rgba(240, 198, 255, .17);
+  --muted: #c4a8d6;
+  --soft: #ead9f4;
+  --white: #fff8ff;
+  --lime: #ff69c7;
+  --lime-deep: #d94da9;
+  --red: #ff637f;
+  --yellow: #ffd65b;
+  --cyan: #51ddf6;
 }
 * { box-sizing: border-box; }
-body { margin: 0; min-width: 320px; min-height: 100vh; background: radial-gradient(ellipse at 72% 0%, rgba(52, 73, 107, .18), transparent 36%), var(--bg); }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: radial-gradient(ellipse at 50% -8%, rgba(255, 113, 210, .25), transparent 31%), radial-gradient(ellipse at 13% 45%, rgba(91, 43, 167, .32), transparent 32%), radial-gradient(ellipse at 88% 42%, rgba(110, 48, 183, .28), transparent 34%), linear-gradient(180deg, #24103f 0%, #1a0b31 64%, #10071f 100%); }
 button, input, textarea, select { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
 a { color: inherit; text-decoration: none; }
